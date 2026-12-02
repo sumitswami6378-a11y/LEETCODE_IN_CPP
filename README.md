@@ -80,6 +80,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0005-longest-palindromic-substring) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0027-remove-element) |
@@ -116,6 +117,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0058-length-of-last-word) |
@@ -238,6 +240,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0005-longest-palindromic-substring) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0509-fibonacci-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0509-fibonacci-number) |
@@ -595,4 +598,8 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0023-merge-k-sorted-lists) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
