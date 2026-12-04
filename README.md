@@ -62,6 +62,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1670-design-front-middle-back-queue](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1670-design-front-middle-back-queue) |
 | [1909-remove-one-element-to-make-the-array-strictly-increasing](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1909-remove-one-element-to-make-the-array-strictly-increasing) |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [1929-concatenation-of-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1929-concatenation-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
@@ -375,6 +376,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2164-sort-even-and-odd-indices-independently) |
@@ -605,4 +607,8 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0005-longest-palindromic-substring) |
+## Quicksort
+|  |
+| ------- |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1913-maximum-product-difference-between-two-pairs) |
 <!---LeetCode Topics End-->
