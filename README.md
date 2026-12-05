@@ -104,6 +104,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [0349-intersection-of-two-arrays](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0611-valid-triangle-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0611-valid-triangle-number) |
+| [0633-sum-of-square-numbers](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0633-sum-of-square-numbers) |
 | [0647-palindromic-substrings](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0647-palindromic-substrings) |
 | [0905-sort-array-by-parity](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0922-sort-array-by-parity-ii) |
@@ -206,6 +207,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [0350-intersection-of-two-arrays-ii](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0441-arranging-coins](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0441-arranging-coins) |
 | [0611-valid-triangle-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0611-valid-triangle-number) |
+| [0633-sum-of-square-numbers](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0633-sum-of-square-numbers) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -224,6 +226,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [0371-sum-of-two-integers](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0371-sum-of-two-integers) |
 | [0441-arranging-coins](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0441-arranging-coins) |
 | [0509-fibonacci-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0509-fibonacci-number) |
+| [0633-sum-of-square-numbers](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0633-sum-of-square-numbers) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1688-count-of-matches-in-tournament](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1688-count-of-matches-in-tournament) |
