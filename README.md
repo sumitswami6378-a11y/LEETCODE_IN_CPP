@@ -205,6 +205,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [0287-find-the-duplicate-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0367-valid-perfect-square](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0441-arranging-coins) |
 | [0611-valid-triangle-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0611-valid-triangle-number) |
 | [0633-sum-of-square-numbers](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0633-sum-of-square-numbers) |
@@ -223,6 +224,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [0268-missing-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0342-power-of-four) |
+| [0367-valid-perfect-square](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0371-sum-of-two-integers) |
 | [0441-arranging-coins](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0441-arranging-coins) |
 | [0509-fibonacci-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0509-fibonacci-number) |
