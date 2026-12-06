@@ -231,6 +231,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [0633-sum-of-square-numbers](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0633-sum-of-square-numbers) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1323-maximum-69-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1323-maximum-69-number) |
 | [1688-count-of-matches-in-tournament](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1688-count-of-matches-in-tournament) |
 | [1952-three-divisors](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -478,6 +479,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0611-valid-triangle-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0611-valid-triangle-number) |
+| [1323-maximum-69-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1323-maximum-69-number) |
 ## Quickselect
 |  |
 | ------- |
