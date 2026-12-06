@@ -8,6 +8,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | ------- |
 | [0001-two-sum](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0033-search-in-rotated-sorted-array) |
@@ -83,6 +84,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0027-remove-element) |
@@ -477,6 +479,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0011-container-with-most-water) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0611-valid-triangle-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0611-valid-triangle-number) |
 | [1323-maximum-69-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1323-maximum-69-number) |
