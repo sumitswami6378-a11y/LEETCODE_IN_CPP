@@ -68,6 +68,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -114,6 +115,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [1346-check-if-n-and-its-double-exist](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -137,6 +139,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [1108-defanging-an-ip-address](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1108-defanging-an-ip-address) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [3174-clear-digits](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3174-clear-digits) |
 ## Stack
 |  |
