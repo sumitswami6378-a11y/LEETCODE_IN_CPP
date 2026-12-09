@@ -74,6 +74,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [2161-partition-array-according-to-given-pivot](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2256-minimum-average-difference](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2256-minimum-average-difference) |
 | [2404-most-frequent-even-element](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2404-most-frequent-even-element) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2540-minimum-common-value](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2540-minimum-common-value) |
@@ -362,6 +363,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0560-subarray-sum-equals-k) |
 | [1480-running-sum-of-1d-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1480-running-sum-of-1d-array) |
+| [2256-minimum-average-difference](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2256-minimum-average-difference) |
 ## Sorting
 |  |
 | ------- |
