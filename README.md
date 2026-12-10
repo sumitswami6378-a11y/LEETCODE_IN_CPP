@@ -126,6 +126,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0005-longest-palindromic-substring) |
+| [0012-integer-to-roman](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
@@ -224,6 +225,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0002-add-two-numbers) |
+| [0012-integer-to-roman](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0048-rotate-image) |
 | [0067-add-binary](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0067-add-binary) |
@@ -300,6 +302,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | ------- |
 | [0001-two-sum](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0012-integer-to-roman](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0141-linked-list-cycle) |
