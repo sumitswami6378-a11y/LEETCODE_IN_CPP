@@ -75,6 +75,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [2164-sort-even-and-odd-indices-independently](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2256-minimum-average-difference](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2295-replace-elements-in-an-array) |
 | [2404-most-frequent-even-element](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2404-most-frequent-even-element) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2540-minimum-common-value](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2540-minimum-common-value) |
@@ -173,6 +174,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [2149-rearrange-array-elements-by-sign](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2295-replace-elements-in-an-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2295-replace-elements-in-an-array) |
 | [3174-clear-digits](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3174-clear-digits) |
 | [3360-stone-removal-game](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3360-stone-removal-game) |
 ## Bit Manipulation
@@ -325,6 +327,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2295-replace-elements-in-an-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2295-replace-elements-in-an-array) |
 | [2404-most-frequent-even-element](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2404-most-frequent-even-element) |
 | [2540-minimum-common-value](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2540-minimum-common-value) |
 ## Linked List
