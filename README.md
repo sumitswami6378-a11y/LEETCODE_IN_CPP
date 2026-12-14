@@ -108,6 +108,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [0287-find-the-duplicate-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0392-is-subsequence](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0392-is-subsequence) |
 | [0611-valid-triangle-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0611-valid-triangle-number) |
 | [0633-sum-of-square-numbers](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0633-sum-of-square-numbers) |
 | [0647-palindromic-substrings](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0647-palindromic-substrings) |
@@ -137,6 +138,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [0257-binary-tree-paths](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0257-binary-tree-paths) |
 | [0387-first-unique-character-in-a-string](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0389-find-the-difference) |
+| [0392-is-subsequence](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0392-is-subsequence) |
 | [0520-detect-capital](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0520-detect-capital) |
 | [0647-palindromic-substrings](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0647-palindromic-substrings) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1071-greatest-common-divisor-of-strings) |
@@ -264,6 +266,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [0053-maximum-subarray](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0392-is-subsequence](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0509-fibonacci-number) |
 | [0647-palindromic-substrings](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0647-palindromic-substrings) |
 ## Recursion
