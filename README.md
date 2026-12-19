@@ -18,6 +18,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [0048-rotate-image](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0054-spiral-matrix) |
+| [0066-plus-one](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0074-search-a-2d-matrix) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -232,6 +233,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [0012-integer-to-roman](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0048-rotate-image) |
+| [0066-plus-one](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0067-add-binary) |
 | [0202-happy-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0263-ugly-number) |
