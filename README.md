@@ -77,6 +77,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [2215-find-the-difference-of-two-arrays](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2256-minimum-average-difference](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2295-replace-elements-in-an-array) |
+| [2401-longest-nice-subarray](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2401-longest-nice-subarray) |
 | [2404-most-frequent-even-element](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2404-most-frequent-even-element) |
 | [2455-average-value-of-even-numbers-that-are-divisible-by-three](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2455-average-value-of-even-numbers-that-are-divisible-by-three) |
 | [2540-minimum-common-value](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2540-minimum-common-value) |
@@ -193,6 +194,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [0342-power-of-four](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0342-power-of-four) |
 | [0371-sum-of-two-integers](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0389-find-the-difference) |
+| [2401-longest-nice-subarray](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2401-longest-nice-subarray) |
 ## Matrix
 |  |
 | ------- |
@@ -623,6 +625,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0003-longest-substring-without-repeating-characters) |
+| [2401-longest-nice-subarray](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2401-longest-nice-subarray) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
