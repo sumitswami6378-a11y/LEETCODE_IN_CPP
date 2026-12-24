@@ -240,6 +240,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [0202-happy-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0367-valid-perfect-square) |
@@ -643,4 +644,8 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 |  |
 | ------- |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1913-maximum-product-difference-between-two-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
