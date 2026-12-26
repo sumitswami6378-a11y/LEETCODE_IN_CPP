@@ -85,6 +85,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [2733-neither-minimum-nor-maximum](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2733-neither-minimum-nor-maximum) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
+| [3842-toggle-light-bulbs](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3875-construct-uniform-parity-array-i) |
 ## Two Pointers
 |  |
@@ -183,6 +184,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [2295-replace-elements-in-an-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2295-replace-elements-in-an-array) |
 | [3174-clear-digits](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3174-clear-digits) |
 | [3360-stone-removal-game](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3842-toggle-light-bulbs) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -340,6 +342,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [2295-replace-elements-in-an-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2295-replace-elements-in-an-array) |
 | [2404-most-frequent-even-element](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2404-most-frequent-even-element) |
 | [2540-minimum-common-value](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2540-minimum-common-value) |
+| [3842-toggle-light-bulbs](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
 | ------- |
@@ -413,6 +416,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [2154-keep-multiplying-found-values-by-two](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2733-neither-minimum-nor-maximum](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2733-neither-minimum-nor-maximum) |
+| [3842-toggle-light-bulbs](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
