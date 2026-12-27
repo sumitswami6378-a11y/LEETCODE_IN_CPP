@@ -151,6 +151,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [3174-clear-digits](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3174-clear-digits) |
+| [3894-traffic-signal-color](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -185,6 +186,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [3174-clear-digits](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3174-clear-digits) |
 | [3360-stone-removal-game](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -268,6 +270,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [2652-sum-multiples](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2652-sum-multiples) |
 | [3360-stone-removal-game](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3360-stone-removal-game) |
 | [3875-construct-uniform-parity-array-i](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
