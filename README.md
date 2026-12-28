@@ -87,6 +87,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3842-toggle-light-bulbs](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3875-construct-uniform-parity-array-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Two Pointers
 |  |
 | ------- |
@@ -389,6 +390,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [0560-subarray-sum-equals-k](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0560-subarray-sum-equals-k) |
 | [1480-running-sum-of-1d-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1480-running-sum-of-1d-array) |
 | [2256-minimum-average-difference](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2256-minimum-average-difference) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sorting
 |  |
 | ------- |
