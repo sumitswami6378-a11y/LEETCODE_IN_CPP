@@ -76,6 +76,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [2161-partition-array-according-to-given-pivot](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2221-find-triangular-sum-of-an-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2256-minimum-average-difference](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2295-replace-elements-in-an-array) |
 | [2401-longest-nice-subarray](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2401-longest-nice-subarray) |
@@ -183,6 +184,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [2149-rearrange-array-elements-by-sign](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2221-find-triangular-sum-of-an-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2295-replace-elements-in-an-array) |
 | [3174-clear-digits](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3174-clear-digits) |
 | [3360-stone-removal-game](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/3360-stone-removal-game) |
@@ -262,6 +264,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [1952-three-divisors](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2119-a-number-after-a-double-reversal](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2119-a-number-after-a-double-reversal) |
+| [2221-find-triangular-sum-of-an-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2235-add-two-integers](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2427-number-of-common-factors) |
@@ -473,6 +476,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | ------- |
 | [1952-three-divisors](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1952-three-divisors) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2221-find-triangular-sum-of-an-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2413-smallest-even-multiple](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2413-smallest-even-multiple) |
 | [2427-number-of-common-factors](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2427-number-of-common-factors) |
 ## Euclidean Algorithm
@@ -660,4 +664,8 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0319-bulb-switcher) |
+## Combinatorics
+|  |
+| ------- |
+| [2221-find-triangular-sum-of-an-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2221-find-triangular-sum-of-an-array) |
 <!---LeetCode Topics End-->
