@@ -119,6 +119,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [0611-valid-triangle-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0611-valid-triangle-number) |
 | [0633-sum-of-square-numbers](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0633-sum-of-square-numbers) |
 | [0647-palindromic-substrings](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0647-palindromic-substrings) |
+| [0680-valid-palindrome-ii](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0680-valid-palindrome-ii) |
 | [0905-sort-array-by-parity](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0977-squares-of-a-sorted-array) |
@@ -148,6 +149,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [0392-is-subsequence](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0392-is-subsequence) |
 | [0520-detect-capital](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0520-detect-capital) |
 | [0647-palindromic-substrings](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0647-palindromic-substrings) |
+| [0680-valid-palindrome-ii](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0680-valid-palindrome-ii) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1108-defanging-an-ip-address](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1108-defanging-an-ip-address) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1910-remove-all-occurrences-of-a-substring) |
@@ -525,6 +527,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [0011-container-with-most-water](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0011-container-with-most-water) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0611-valid-triangle-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0611-valid-triangle-number) |
+| [0680-valid-palindrome-ii](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0680-valid-palindrome-ii) |
 | [1323-maximum-69-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/1323-maximum-69-number) |
 ## Quickselect
 |  |
