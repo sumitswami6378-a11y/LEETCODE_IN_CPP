@@ -232,6 +232,7 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0222-count-complete-tree-nodes](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -677,4 +678,8 @@ My journey of solving LeetCode problems in C++, focusing on Data Structures, Alg
 |  |
 | ------- |
 | [2221-find-triangular-sum-of-an-array](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/2221-find-triangular-sum-of-an-array) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sumitswami6378-a11y/LEETCODE_IN_CPP/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
